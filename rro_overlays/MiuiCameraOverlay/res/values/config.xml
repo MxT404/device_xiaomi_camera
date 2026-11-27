@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!-- Leica Camera Overlay Configuration for Poco F3 -->
+<!-- Leica Camera defaults for veux and peux -->
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
-   <!-- enable to use Parallel processing and it's features in Photo modes with Rear cameras,
-        main features are Leica/Film filters, AI Watermark, Supermoon, Leica/Redmi watermarks
-        Parallel processing is usually broken on AOSP and MIUI/HyperOS ports, 
-        on AOSP it may be fixed by including some libs, also heavily depends on Device Tree and ROM sources -->
-   <bool name="pref_camera_parallel_process_enable_default">true</bool>
+   <!-- Rear Photo mode needs the standard JPEG stream sizes on the veux HAL. -->
+   <bool name="pref_camera_parallel_process_enable_default">false</bool>
 
    <!-- Portrait Mode -->
    <!-- Disable Portrait Fix by default -->
