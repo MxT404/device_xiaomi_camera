@@ -103,13 +103,15 @@ PRODUCT_PACKAGES += \
 
 # Camera Properties (aligned with tested veux/peux vendor.prop)
 PRODUCT_VENDOR_PROPERTIES += \
-    camera.force_snaps_on_shutter_denoise=false \
     vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.camera,com.xiaomi.camera \
     persist.camera.aux.packagelist=org.codeaurora.snapcam,com.android.camera,com.xiaomi.camera \
     persist.vendor.camera.privapp.list=com.android.camera,org.codeaurora.snapcam,com.shamim.cam \
     persist.vendor.camera.HAL3.enabled=1 \
     vendor.camera.lowpower.record.enable=0 \
     persist.vendor.camera.logInfoMask=false
+
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    camera.force_snaps_on_shutter_denoise=false
 
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.com.google.lens.oem_camera_package=com.android.camera \
